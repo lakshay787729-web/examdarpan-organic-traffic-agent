@@ -62,4 +62,3 @@ Possible search phrases for those sections (estimates):
 ## Internal links you could add
 
 - Link to [Disclaimer | Exam Darpan](https://examdarpan.in/disclaimer) (shares: official, website, करने, संबंधित)
-- Link to [Terms & Conditions | Exam Darpan](https://examdarpan.in/terms) (shares: information, official, website, करने)

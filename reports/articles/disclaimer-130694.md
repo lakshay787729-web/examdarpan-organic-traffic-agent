@@ -54,4 +54,4 @@ Possible search phrases for those sections (estimates):
 ## Internal links you could add
 
 - Link to [About Us | Exam Darpan](https://examdarpan.in/about) (shares: authority, darpan, exam, official, website)
-- Link to [Terms & Conditions | Exam Darpan](https://examdarpan.in/terms) (shares: darpan, exam, official, website, करने)
+- Link to [Terms & Conditions | Exam Darpan](https://examdarpan.in/terms) (shares: darpan, official, website, किसी, संबंधित)

@@ -7,7 +7,7 @@ and it does not create fake visits or clicks.
 
 - Articles found in sitemap: 21
 - Articles read so far: 21 (100%)
-- Issues: 7 high, 30 medium, 38 low
+- Issues: 7 high, 29 medium, 38 low
 
 ## Search Console status
 

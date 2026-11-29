@@ -1455,7 +1455,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-22T21:16:00Z",
+   "last_fetched": "2026-11-29T21:31:36Z",
    "lastmod": "2026-11-22T17:30:09.650000Z",
    "needs_refresh": false,
    "page": {
@@ -2067,7 +2067,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-22T21:16:00Z",
+   "last_fetched": "2026-11-29T21:31:36Z",
    "lastmod": "2026-11-22T17:38:53.380000Z",
    "needs_refresh": false,
    "page": {
@@ -11980,36 +11980,33 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-22T15:41:32Z",
+   "last_fetched": "2026-11-29T21:31:36Z",
    "lastmod": null,
    "needs_refresh": false,
    "page": {
     "canonical": "https://examdarpan.in/terms",
-    "content_hash": "bb3c010b02b7b970",
+    "content_hash": "027cb621f5d5b6a6",
     "deadline_dates": [],
     "description": "Exam Darpan की Terms & Conditions पढ़ें। वेबसाइट की जानकारी, आधिकारिक स्रोतों के उपयोग, बाहरी लिंक, उपयोगकर्ता की जिम्मेदारियों और सेवा संबंधी नियमों को समझें।",
     "exam_related": true,
-    "excerpt": "Terms & Conditions Last updated: 27 October 2026 Exam Darpan एक independent education और government-job information portal है। Website का उपयोग करके आप इन Terms & Conditions को स्वीकार करते हैं। यदि आप इन terms से सहमत नहीं हैं, तो website का उपयोग न करें। 1. Purpose of the Website Website पर government jobs, recruitment, examinations, admit cards, results, answer keys, exam calendars और education-related information प्रस्तुत की जाती है। 2. Information Accuracy हम available official और public sources के आधार पर information को accurate और updated रखने का प्रयास करते हैं। Recruitment dates, vacancies, eligibility, fees और examination schedules बदल सकते हैं। किसी application, payment या examination से पहले latest official notification verify करना user की जिम्मेदारी है। 3. Independent Website Exam Darpan किसी government department, commission, board, recruitment agency या examination authority की official website नहीं है। 4. User Conduct Website का उपयोग lawful purposes के लिए करें। Website को damage या disrupt करने, unauthorized access पाने या security bypass करने का प्रयास न करें। False, unlawful या harmful information submit न करें। Website या उसके systems को spam, malware या abusiv",
+    "excerpt": "Terms & Conditions Last updated: 22 November 2026 इन Terms & Conditions में Exam Darpan (https://examdarpan.in) वेबसाइट और उपलब्ध features के उपयोग की सामान्य शर्तें दी गई हैं। Website का उपयोग जारी रखकर आप इन शर्तों को पढ़ने और लागू सीमा तक इनका पालन करने के लिए सहमत होते हैं। यदि आप सहमत नहीं हैं, तो website या संबंधित feature का उपयोग बंद कर सकते हैं। 1. About the Website Exam Darpan एक स्वतंत्र educational information portal है, जहाँ government jobs, recruitment, examinations, admit cards, results, answer keys, scholarships, syllabus, quizzes और practice material से संबंधित जानकारी दी जाती है। यह किसी सरकारी विभाग, आयोग, भर्ती बोर्ड या परीक्षा प्राधिकरण की official website नहीं है। 2. Informational Content and Official Verification हम उपलब्ध official और public sources के आधार पर सामग्री को सही और उपयोगी रखने का प्रयास करते हैं, लेकिन dates, vacancies, eligibility, fees और examination schedules बदल सकते हैं। किसी application, payment, travel या अन्य महत्वपूर्ण निर्णय से पहले संबंधित authority की नवीनतम official notification और portal जाँचना आपकी जिम्मेदारी है। Official notice और website summary में अंतर हो तो official notice को प्राथमिकता दें। 3. Permitted and Prohibited Use आप ",
     "external_link_count": 0,
     "final_url": "https://examdarpan.in/terms",
     "h1s": [
      "Terms & Conditions"
     ],
     "h2s": [
-     "1. Purpose of the Website",
-     "2. Information Accuracy",
-     "3. Independent Website",
-     "4. User Conduct",
-     "5. Intellectual Property",
-     "6. Third-Party Links",
-     "7. Advertising and Analytics",
-     "8. No Guarantee",
-     "9. Responsibility",
+     "1. About the Website",
+     "2. Informational Content and Official Verification",
+     "3. Permitted and Prohibited Use",
+     "4. Intellectual Property and Third-Party Material",
+     "5. User-Submitted Information and Quiz Features",
+     "6. External Links, Advertising and Analytics",
+     "7. Availability and Changes",
+     "8. No Professional, Recruitment or Selection Advice",
+     "9. Disclaimer and Limitation",
      "10. Changes to These Terms",
-     "11. Contact",
-     "12. Quiz, Scores and Public Leaderboards",
-     "13. No Recruitment or Selection Guarantee",
-     "14. Reporting Issues",
+     "11. Contact and Issue Reports",
      "Browse Exam Updates",
      "Student Corner",
      "Quick Links",
@@ -12021,10 +12018,12 @@
      "admit card",
      "eligibility",
      "notification",
-     "result"
+     "result",
+     "syllabus"
     ],
     "internal_links": [
      "https://examdarpan.in/privacy",
+     "https://examdarpan.in/disclaimer",
      "https://examdarpan.in/contact"
     ],
     "lang": "hi",
@@ -12033,7 +12032,7 @@
     "phrases": [
      [
       "exam darpan",
-      5
+      4
      ],
      [
       "third party",
@@ -12044,39 +12043,39 @@
       3
      ],
      [
+      "third party सामग्री",
+      2
+     ],
+     [
+      "website की सामग्री",
+      2
+     ],
+     [
+      "करते हैं लेकिन",
+      2
+     ],
+     [
+      "रखने का प्रयास",
+      2
+     ],
+     [
       "display name",
-      3
-     ],
-     [
-      "इन terms",
-      3
-     ],
-     [
-      "result की guarantee",
       2
      ],
      [
-      "third party links",
-      2
-     ],
-     [
-      "आप इन terms",
-      2
-     ],
-     [
-      "application payment",
-      2
-     ],
-     [
-      "examination authority",
-      2
-     ],
-     [
-      "government department",
+      "external services",
       2
      ],
      [
       "intellectual property",
+      2
+     ],
+     [
+      "official notice",
+      2
+     ],
+     [
+      "official verification",
       2
      ]
     ],
@@ -12087,66 +12086,66 @@
     "top_terms": [
      [
       "website",
-      13
-     ],
-     [
-      "terms",
-      8
-     ],
-     [
-      "exam",
-      6
-     ],
-     [
-      "information",
-      6
-     ],
-     [
-      "darpan",
-      5
-     ],
-     [
-      "examination",
-      5
-     ],
-     [
-      "government",
-      5
-     ],
-     [
-      "recruitment",
-      5
-     ],
-     [
-      "करने",
-      5
-     ],
-     [
-      "किसी",
-      5
-     ],
-     [
-      "guarantee",
-      4
+      16
      ],
      [
       "official",
+      8
+     ],
+     [
+      "terms",
+      7
+     ],
+     [
+      "अन्य",
+      7
+     ],
+     [
+      "किसी",
+      6
+     ],
+     [
+      "संबंधित",
+      6
+     ],
+     [
+      "सामग्री",
+      6
+     ],
+     [
+      "आप",
+      5
+     ],
+     [
+      "उपयोग",
+      5
+     ],
+     [
+      "करेंगे",
+      5
+     ],
+     [
+      "लागू",
+      5
+     ],
+     [
+      "darpan",
       4
      ],
      [
-      "party",
+      "exam",
       4
      ],
      [
-      "quiz",
+      "external",
       4
      ],
      [
-      "third",
+      "features",
       4
      ]
     ],
-    "word_count": 574,
+    "word_count": 734,
     "years": [
      2026
     ]
@@ -12933,6 +12932,6 @@
  },
  "meta": {
   "schema": 1,
-  "sitemap_slot": 83146
+  "sitemap_slot": 83147
  }
 }

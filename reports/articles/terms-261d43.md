@@ -2,13 +2,11 @@
 
 URL: https://examdarpan.in/terms
 
-**SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 574 | Last read: 2026-11-22T15:41:32Z | Published: unknown | Updated: unknown
+**SEO health score: 97/100** (this is this agent's own checklist score, not a Google score)
+Words: 734 | Last read: 2026-11-29T21:31:36Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
-- **MEDIUM**: Only 2 links to other Exam Darpan pages.  
-  Fix: Link to related articles where it helps readers (see suggestions below).
 - **LOW**: No publish or update date found.  
   Fix: Show and mark up a published/updated date so readers and Google can judge freshness.
 
@@ -21,23 +19,22 @@ Words: 574 | Last read: 2026-11-22T15:41:32Z | Published: unknown | Updated: unk
 _These are ideas taken from the article text. They are NOT search-volume numbers. Check real queries in Search Console._
 
 - Terms & Conditions (title)
-- 1. Purpose of the Website (sub-heading (H2))
-- 2. Information Accuracy (sub-heading (H2))
-- 3. Independent Website (sub-heading (H2))
-- 4. User Conduct (sub-heading (H2))
-- 5. Intellectual Property (sub-heading (H2))
-- 6. Third-Party Links (sub-heading (H2))
-- exam darpan (repeated in text, appears 5 times)
+- 1. About the Website (sub-heading (H2))
+- 2. Informational Content and Official Verification (sub-heading (H2))
+- 3. Permitted and Prohibited Use (sub-heading (H2))
+- 4. Intellectual Property and Third-Party Material (sub-heading (H2))
+- 5. User-Submitted Information and Quiz Features (sub-heading (H2))
+- 6. External Links, Advertising and Analytics (sub-heading (H2))
+- exam darpan (repeated in text, appears 4 times)
 - third party (repeated in text, appears 4 times)
 - website का उपयोग (repeated in text, appears 3 times)
-- display name (repeated in text, appears 3 times)
-- इन terms (repeated in text, appears 3 times)
+- third party सामग्री (repeated in text, appears 2 times)
+- website की सामग्री (repeated in text, appears 2 times)
 
 ### Topics the article does not mention yet
 _Add a section only if it is relevant AND you can confirm the facts from the official notice._
 
 - last date
-- syllabus
 - how to apply
 - salary
 - age limit
@@ -45,13 +42,7 @@ _Add a section only if it is relevant AND you can confirm the facts from the off
 
 Possible search phrases for those sections (estimates):
 - Terms & Conditions last date
-- Terms & Conditions syllabus
 - Terms & Conditions how to apply
 - Terms & Conditions salary
 - Terms & Conditions age limit
 - Terms & Conditions cut off
-
-## Internal links you could add
-
-- Link to [About Us | Exam Darpan](https://examdarpan.in/about) (shares: darpan, exam, information, official, website)
-- Link to [Disclaimer | Exam Darpan](https://examdarpan.in/disclaimer) (shares: darpan, exam, official, website, करने)
