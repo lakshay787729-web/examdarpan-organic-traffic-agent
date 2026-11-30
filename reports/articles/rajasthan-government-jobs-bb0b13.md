@@ -3,11 +3,11 @@
 URL: https://examdarpan.in/rajasthan-government-jobs
 
 **SEO health score: 69/100** (this is this agent's own checklist score, not a Google score)
-Words: 43 | Last read: 2026-11-23T09:50:58Z | Published: unknown | Updated: unknown
+Words: 54 | Last read: 2026-11-30T12:33:58Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
-- **HIGH**: Only 43 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.  
+- **HIGH**: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.  
   Fix: Check the page with URL Inspection in Search Console. Prefer server-rendered or pre-rendered article text.
 - **MEDIUM**: Only 1 links to other Exam Darpan pages.  
   Fix: Link to related articles where it helps readers (see suggestions below).

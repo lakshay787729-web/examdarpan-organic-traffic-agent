@@ -52,7 +52,7 @@ and it does not create fake visits or clicks.
 6. Rajasthan Government Jobs 2026 | Rajasthan Vacancy, RPSC, RSSB & Police Jobs | Exam Darpan  
    https://examdarpan.in/rajasthan-government-jobs  
    Priority 31 | score 69/100
-   - HIGH: Only 43 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
+   - HIGH: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
    - MEDIUM: Only 1 links to other Exam Darpan pages.
    - LOW: Meta description is long (192 characters).
 7. सरकारी योजनाएं | Exam Darpan  
