@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/jee-main-2027-registration
 
 **SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 2515 | Last read: 2026-11-22T21:16:00Z | Published: 2026-10-25 | Updated: 2026-11-22
+Words: 2515 | Last read: 2026-11-30T02:54:14Z | Published: 2026-10-25 | Updated: 2026-11-22
 
 ## Things to fix
 
