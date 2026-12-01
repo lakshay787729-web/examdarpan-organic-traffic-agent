@@ -7,7 +7,7 @@ and it does not create fake visits or clicks.
 
 - Articles found in sitemap: 21
 - Articles read so far: 21 (100%)
-- Issues: 7 high, 29 medium, 38 low
+- Issues: 7 high, 30 medium, 38 low
 
 ## Search Console status
 
@@ -70,8 +70,8 @@ and it does not create fake visits or clicks.
 9. All India Government Jobs 2026 – Latest Central Govt Jobs | Exam Darpan  
    https://examdarpan.in/all-india-government-jobs  
    Priority 23 | score 77/100
-   - MEDIUM: Only 0 links to other Exam Darpan pages.
-   - MEDIUM: Only 95 words of article text.
+   - MEDIUM: Only 1 links to other Exam Darpan pages.
+   - MEDIUM: Only 120 words of article text.
    - LOW: Meta description is long (166 characters).
 10. Disclaimer | Exam Darpan  
    https://examdarpan.in/disclaimer  

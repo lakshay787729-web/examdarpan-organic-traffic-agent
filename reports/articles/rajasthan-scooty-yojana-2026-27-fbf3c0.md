@@ -3,11 +3,11 @@
 URL: https://examdarpan.in/rajasthan-scooty-yojana-2026-27
 
 **SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 2439 | Last read: 2026-11-23T09:50:58Z | Published: 2026-09-30 | Updated: 2026-11-22
+Words: 2439 | Last read: 2026-12-01T03:03:04Z | Published: 2026-09-30 | Updated: 2026-11-22
 
 ## Things to fix
 
-- **MEDIUM**: Mentions deadline date(s) already passed: 2026-10-25, 2026-11-22.  
+- **MEDIUM**: Mentions deadline date(s) already passed: 2026-10-25, 2026-11-22, 2026-11-30.  
   Fix: Make clear whether applications are closed, or update after checking the official notice.
 - **LOW**: 4 image(s) without alt text.  
   Fix: Add short descriptive alt text.

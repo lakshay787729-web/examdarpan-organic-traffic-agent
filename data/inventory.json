@@ -176,16 +176,16 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-23T21:44:09Z",
+   "last_fetched": "2026-12-01T03:03:04Z",
    "lastmod": "2026-10-25T11:37:29.212000Z",
    "needs_refresh": false,
    "page": {
     "canonical": "https://examdarpan.in/all-india-government-jobs",
-    "content_hash": "a3a857601e7cc974",
+    "content_hash": "e65b576f66a71b53",
     "deadline_dates": [],
     "description": "All India Government Jobs 2026 की latest सरकारी भर्ती updates। SSC, Railway, Banking, Defence, India Post, PSU, Teaching और अन्य Central Government Jobs एक जगह देखें।",
     "exam_related": true,
-    "excerpt": "Latest All India Government Jobs नई सरकारी भर्तियां publish होते ही यह list automatically update होगी। Rajasthan-specific jobs को अलग Rajasthan Jobs Hub में रखा गया है। Loading jobs... All Jobs SSC Railway Banking Defence India Post Teaching PSU Other Latest government jobs load हो रही हैं... Important Official Recruitment Sources आवेदन करने से पहले संबंधित भर्ती की official notification और official recruitment website पर details जरूर verify करें। SSC UPSC Indian Railways India Post IBPS Indian Army Latest All India Government Job Updates Latest published updates with direct internal links for easy navigation.",
+    "excerpt": "Latest All India Government Jobs नई सरकारी भर्तियां publish होते ही यह list automatically update होगी। Rajasthan-specific jobs को अलग Rajasthan Jobs Hub में रखा गया है। 0 jobs All Jobs SSC Railway Banking Defence India Post Teaching PSU Other अभी All India Government Jobs category में कोई published recruitment update उपलब्ध नहीं है। नई verified central-government भर्ती publish होने पर यह सूची यहाँ दिखाई जाएगी। सभी प्रकाशित अपडेट देखें → Important Official Recruitment Sources आवेदन करने से पहले संबंधित भर्ती की official notification और official recruitment website पर details जरूर verify करें। SSC UPSC Indian Railways India Post IBPS Indian Army Latest All India Government Job Updates Latest published updates with direct internal links for easy navigation.",
     "external_link_count": 6,
     "final_url": "https://examdarpan.in/all-india-government-jobs",
     "h1s": [
@@ -203,21 +203,23 @@
     "intents_present": [
      "notification"
     ],
-    "internal_links": [],
+    "internal_links": [
+     "https://examdarpan.in/category-latest-updates"
+    ],
     "lang": "hi",
     "modified": null,
     "noindex": false,
     "phrases": [
      [
-      "latest all india",
-      2
-     ],
-     [
-      "government jobs",
-      2
-     ],
-     [
       "india government",
+      3
+     ],
+     [
+      "india government jobs",
+      2
+     ],
+     [
+      "latest all india",
       2
      ],
      [
@@ -240,18 +242,22 @@
      ],
      [
       "india",
+      5
+     ],
+     [
+      "government",
       4
      ],
      [
       "latest",
-      4
-     ],
-     [
-      "government",
       3
      ],
      [
       "official",
+      3
+     ],
+     [
+      "recruitment",
       3
      ],
      [
@@ -263,11 +269,15 @@
       2
      ],
      [
-      "rajasthan",
+      "publish",
       2
      ],
      [
-      "recruitment",
+      "published",
+      2
+     ],
+     [
+      "rajasthan",
       2
      ],
      [
@@ -275,27 +285,19 @@
       2
      ],
      [
+      "update",
+      2
+     ],
+     [
       "updates",
       2
      ],
      [
-      "army",
-      1
-     ],
-     [
-      "automatically",
-      1
-     ],
-     [
-      "banking",
-      1
-     ],
-     [
-      "defence",
-      1
+      "नई",
+      2
      ]
     ],
-    "word_count": 95,
+    "word_count": 120,
     "years": []
    }
   },
@@ -1087,7 +1089,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-23T21:44:09Z",
+   "last_fetched": "2026-12-01T03:03:04Z",
    "lastmod": "2026-11-22T17:07:09.438000Z",
    "needs_refresh": false,
    "page": {
@@ -7689,7 +7691,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-23T09:50:58Z",
+   "last_fetched": "2026-12-01T03:03:04Z",
    "lastmod": "2026-11-22T17:25:57.990000Z",
    "needs_refresh": false,
    "page": {
@@ -12932,6 +12934,6 @@
  },
  "meta": {
   "schema": 1,
-  "sitemap_slot": 83150
+  "sitemap_slot": 83152
  }
 }

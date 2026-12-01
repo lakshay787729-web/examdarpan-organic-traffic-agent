@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/category-admit-card
 
 **SEO health score: 69/100** (this is this agent's own checklist score, not a Google score)
-Words: 54 | Last read: 2026-11-23T21:44:09Z | Published: unknown | Updated: unknown
+Words: 54 | Last read: 2026-12-01T03:03:04Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 

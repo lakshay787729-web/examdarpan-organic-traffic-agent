@@ -3,13 +3,13 @@
 URL: https://examdarpan.in/all-india-government-jobs
 
 **SEO health score: 77/100** (this is this agent's own checklist score, not a Google score)
-Words: 95 | Last read: 2026-11-23T21:44:09Z | Published: unknown | Updated: unknown
+Words: 120 | Last read: 2026-12-01T03:03:04Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
-- **MEDIUM**: Only 0 links to other Exam Darpan pages.  
+- **MEDIUM**: Only 1 links to other Exam Darpan pages.  
   Fix: Link to related articles where it helps readers (see suggestions below).
-- **MEDIUM**: Only 95 words of article text.  
+- **MEDIUM**: Only 120 words of article text.  
   Fix: Add genuinely useful detail: eligibility, important dates, steps to apply, official links, FAQs.
 - **LOW**: Meta description is long (166 characters).  
   Fix: Shorten to about 160 characters.
@@ -33,9 +33,9 @@ _These are ideas taken from the article text. They are NOT search-volume numbers
 - Quick Links (sub-heading (H2))
 - Student Corner (sub-heading (H2))
 - Information (sub-heading (H2))
+- india government (repeated in text, appears 3 times)
+- india government jobs (repeated in text, appears 2 times)
 - latest all india (repeated in text, appears 2 times)
-- government jobs (repeated in text, appears 2 times)
-- india government (repeated in text, appears 2 times)
 - india post (repeated in text, appears 2 times)
 - official recruitment (repeated in text, appears 2 times)
 
@@ -62,3 +62,7 @@ Possible search phrases for those sections (estimates):
 - All India Government Jobs 2026 salary
 - All India Government Jobs 2026 age limit
 - All India Government Jobs 2026 cut off
+
+## Internal links you could add
+
+- Link to [Rajasthan Government Jobs 2026 | Rajasthan Vacancy, RPSC, RSSB & Police Jobs | Exam Darpan](https://examdarpan.in/rajasthan-government-jobs) (shares: jobs, published, rajasthan, recruitment)
