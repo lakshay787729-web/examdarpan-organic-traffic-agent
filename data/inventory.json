@@ -6902,7 +6902,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-23T21:44:09Z",
+   "last_fetched": "2026-12-01T20:49:57Z",
    "lastmod": "2026-11-22T17:21:53.956000Z",
    "needs_refresh": false,
    "page": {
@@ -12934,6 +12934,6 @@
  },
  "meta": {
   "schema": 1,
-  "sitemap_slot": 83152
+  "sitemap_slot": 83155
  }
 }
