@@ -6,7 +6,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-25T09:16:37Z",
+   "last_fetched": "2026-12-02T16:27:09Z",
    "lastmod": null,
    "needs_refresh": false,
    "page": {
@@ -914,7 +914,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-25T09:16:37Z",
+   "last_fetched": "2026-12-02T16:27:09Z",
    "lastmod": null,
    "needs_refresh": false,
    "page": {
@@ -4225,7 +4225,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-11-25T00:51:05Z",
+   "last_fetched": "2026-12-02T16:27:09Z",
    "lastmod": "2026-11-10",
    "needs_refresh": false,
    "page": {
@@ -12934,6 +12934,6 @@
  },
  "meta": {
   "schema": 1,
-  "sitemap_slot": 83155
+  "sitemap_slot": 83158
  }
 }

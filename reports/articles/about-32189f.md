@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/about
 
 **SEO health score: 73/100** (this is this agent's own checklist score, not a Google score)
-Words: 416 | Last read: 2026-11-25T09:16:37Z | Published: unknown | Updated: unknown
+Words: 416 | Last read: 2026-12-02T16:27:09Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
