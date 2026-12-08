@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/rajasthan-scholarship-yojana-2026-27
 
 **SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 1749 | Last read: 2026-11-30T12:33:58Z | Published: 2026-10-04 | Updated: 2026-11-22
+Words: 1749 | Last read: 2026-12-08T01:54:17Z | Published: 2026-10-04 | Updated: 2026-11-22
 
 ## Things to fix
 

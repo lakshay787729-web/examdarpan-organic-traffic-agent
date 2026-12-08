@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/rajasthan-government-jobs
 
 **SEO health score: 69/100** (this is this agent's own checklist score, not a Google score)
-Words: 54 | Last read: 2026-11-30T12:33:58Z | Published: unknown | Updated: unknown
+Words: 54 | Last read: 2026-12-08T01:54:17Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
