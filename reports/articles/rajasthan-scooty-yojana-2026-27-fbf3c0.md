@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/rajasthan-scooty-yojana-2026-27
 
 **SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 2439 | Last read: 2026-12-01T03:03:04Z | Published: 2026-09-30 | Updated: 2026-11-22
+Words: 2439 | Last read: 2026-12-08T12:32:46Z | Published: 2026-09-30 | Updated: 2026-11-22
 
 ## Things to fix
 

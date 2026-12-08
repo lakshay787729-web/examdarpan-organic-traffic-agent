@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/all-india-government-jobs
 
 **SEO health score: 77/100** (this is this agent's own checklist score, not a Google score)
-Words: 120 | Last read: 2026-12-01T03:03:04Z | Published: unknown | Updated: unknown
+Words: 120 | Last read: 2026-12-08T12:32:46Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
