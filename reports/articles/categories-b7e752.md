@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/categories
 
 **SEO health score: 87/100** (this is this agent's own checklist score, not a Google score)
-Words: 266 | Last read: 2026-12-02T16:27:09Z | Published: unknown | Updated: unknown
+Words: 266 | Last read: 2026-12-09T23:08:56Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
