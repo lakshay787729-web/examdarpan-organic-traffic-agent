@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/disclaimer
 
 **SEO health score: 80/100** (this is this agent's own checklist score, not a Google score)
-Words: 604 | Last read: 2026-12-04T09:45:03Z | Published: unknown | Updated: unknown
+Words: 604 | Last read: 2026-12-11T21:12:20Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
