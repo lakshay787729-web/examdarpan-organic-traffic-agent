@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/category-entrance-exams
 
 **SEO health score: 62/100** (this is this agent's own checklist score, not a Google score)
-Words: 51 | Last read: 2026-12-07T02:44:01Z | Published: unknown | Updated: unknown
+Words: 51 | Last read: 2026-12-14T06:45:49Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
