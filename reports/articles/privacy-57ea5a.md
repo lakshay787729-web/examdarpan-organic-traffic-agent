@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/privacy
 
 **SEO health score: 80/100** (this is this agent's own checklist score, not a Google score)
-Words: 1001 | Last read: 2026-12-12T11:03:16Z | Published: unknown | Updated: unknown
+Words: 1001 | Last read: 2026-12-19T12:48:25Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
