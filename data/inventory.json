@@ -4122,7 +4122,7 @@
    "in_sitemap": true,
    "last_error": null,
    "last_failure_at": null,
-   "last_fetched": "2026-12-13T02:44:18Z",
+   "last_fetched": "2026-12-20T07:22:51Z",
    "lastmod": "2026-11-21",
    "needs_refresh": false,
    "page": {
@@ -12934,6 +12934,6 @@
  },
  "meta": {
   "schema": 1,
-  "sitemap_slot": 83228
+  "sitemap_slot": 83229
  }
 }
