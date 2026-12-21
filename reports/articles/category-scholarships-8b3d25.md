@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/category-scholarships
 
 **SEO health score: 65/100** (this is this agent's own checklist score, not a Google score)
-Words: 52 | Last read: 2026-12-14T06:45:49Z | Published: unknown | Updated: unknown
+Words: 52 | Last read: 2026-12-21T13:04:35Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
