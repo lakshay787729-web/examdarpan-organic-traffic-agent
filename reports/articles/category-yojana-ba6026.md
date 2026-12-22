@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/category-yojana
 
 **SEO health score: 72/100** (this is this agent's own checklist score, not a Google score)
-Words: 51 | Last read: 2026-12-15T02:50:04Z | Published: unknown | Updated: unknown
+Words: 51 | Last read: 2026-12-22T02:51:11Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
