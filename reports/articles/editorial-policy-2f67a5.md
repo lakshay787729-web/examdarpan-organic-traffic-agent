@@ -3,7 +3,7 @@
 URL: https://examdarpan.in/editorial-policy
 
 **SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
-Words: 834 | Last read: 2026-12-18T22:26:27Z | Published: unknown | Updated: unknown
+Words: 834 | Last read: 2026-12-25T23:35:28Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
