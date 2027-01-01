@@ -7,7 +7,7 @@ and it does not create fake visits or clicks.
 
 - Articles found in sitemap: 21
 - Articles read so far: 21 (100%)
-- Issues: 7 high, 30 medium, 38 low
+- Issues: 7 high, 41 medium, 38 low
 
 ## Search Console status
 
@@ -19,94 +19,96 @@ and it does not create fake visits or clicks.
 
 ## Fix these first (top 15)
 
-1. राजस्थान CET (10+2 स्तर) 2026 - मॉक टेस्ट #6 (120 नए प्रश्न | 240 अंक | 1/3 नेगेटिव)  
+1. Scholarships | Exam Darpan  
+   https://examdarpan.in/category-scholarships  
+   Priority 42 | score 58/100
+   - HIGH: Only 52 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
+   - MEDIUM: Only 1 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+2. राजस्थान CET (10+2 स्तर) 2026 - मॉक टेस्ट #6 (120 नए प्रश्न | 240 अंक | 1/3 नेगेटिव)  
    https://examdarpan.in/mock-tests/Rajasthan_CET_120_Mock_Test_Examdarpan-v6-fixed  
    Priority 42 | score 58/100
    - HIGH: Only 36 words were visible in the raw HTML but the page loads 4 scripts. The content may be added by JavaScript, which this agent cannot see.
    - MEDIUM: No meta description.
    - MEDIUM: Only 0 links to other Exam Darpan pages.
-2. Entrance Exams | Exam Darpan  
+3. Admit Card | Exam Darpan  
+   https://examdarpan.in/category-admit-card  
+   Priority 38 | score 62/100
+   - HIGH: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
+   - MEDIUM: Only 1 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+4. Entrance Exams | Exam Darpan  
    https://examdarpan.in/category-entrance-exams  
    Priority 38 | score 62/100
    - HIGH: Only 51 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
    - MEDIUM: Mentions deadline date(s) already passed: 2026-10-25, 2026-11-22.
    - MEDIUM: Only 1 links to other Exam Darpan pages.
-3. Scholarships | Exam Darpan  
-   https://examdarpan.in/category-scholarships  
-   Priority 35 | score 65/100
-   - HIGH: Only 52 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
+5. Rajasthan Government Jobs 2026 | Rajasthan Vacancy, RPSC, RSSB & Police Jobs | Exam Darpan  
+   https://examdarpan.in/rajasthan-government-jobs  
+   Priority 38 | score 62/100
+   - HIGH: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
    - MEDIUM: Only 1 links to other Exam Darpan pages.
-   - MEDIUM: Title is very similar to https://examdarpan.in/about. They may compete for the same searches (a guess based on titles only).
-4. राजस्थान CET (सीनियर सैकण्डरी स्तर) 2026 - 120 प्रश्न ऑनलाइन मॉक टेस्ट | Exam Darpan  
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+6. सरकारी योजनाएं | Exam Darpan  
+   https://examdarpan.in/category-yojana  
+   Priority 35 | score 65/100
+   - HIGH: Only 51 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
+   - MEDIUM: Only 1 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+7. राजस्थान CET (सीनियर सैकण्डरी स्तर) 2026 - 120 प्रश्न ऑनलाइन मॉक टेस्ट | Exam Darpan  
    https://examdarpan.in/mock-tests/cet-mock-test  
    Priority 35 | score 65/100
    - HIGH: Only 34 words were visible in the raw HTML but the page loads 3 scripts. The content may be added by JavaScript, which this agent cannot see.
    - MEDIUM: Only 0 links to other Exam Darpan pages.
    - MEDIUM: No other article links to this page.
-5. Admit Card | Exam Darpan  
-   https://examdarpan.in/category-admit-card  
-   Priority 31 | score 69/100
-   - HIGH: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
-   - MEDIUM: Only 1 links to other Exam Darpan pages.
-   - LOW: Meta description is short (62 characters).
-6. Rajasthan Government Jobs 2026 | Rajasthan Vacancy, RPSC, RSSB & Police Jobs | Exam Darpan  
-   https://examdarpan.in/rajasthan-government-jobs  
-   Priority 31 | score 69/100
-   - HIGH: Only 54 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
-   - MEDIUM: Only 1 links to other Exam Darpan pages.
-   - LOW: Meta description is long (192 characters).
-7. सरकारी योजनाएं | Exam Darpan  
-   https://examdarpan.in/category-yojana  
-   Priority 28 | score 72/100
-   - HIGH: Only 51 words were visible in the raw HTML but the page loads 8 scripts. The content may be added by JavaScript, which this agent cannot see.
-   - MEDIUM: Only 1 links to other Exam Darpan pages.
-   - LOW: No publish or update date found.
 8. About Us | Exam Darpan  
    https://examdarpan.in/about  
-   Priority 27 | score 73/100
+   Priority 34 | score 66/100
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
    - MEDIUM: Title is very similar to https://examdarpan.in/category-scholarships. They may compete for the same searches (a guess based on titles only).
    - MEDIUM: Title is very similar to https://examdarpan.in/contact. They may compete for the same searches (a guess based on titles only).
-   - MEDIUM: Title is very similar to https://examdarpan.in/disclaimer. They may compete for the same searches (a guess based on titles only).
-9. All India Government Jobs 2026 – Latest Central Govt Jobs | Exam Darpan  
+9. Disclaimer | Exam Darpan  
+   https://examdarpan.in/disclaimer  
+   Priority 27 | score 73/100
+   - MEDIUM: Only 2 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+   - MEDIUM: Title is very similar to https://examdarpan.in/about. They may compete for the same searches (a guess based on titles only).
+10. Privacy Policy | Exam Darpan  
+   https://examdarpan.in/privacy  
+   Priority 27 | score 73/100
+   - MEDIUM: Only 1 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+   - MEDIUM: Title is very similar to https://examdarpan.in/editorial-policy. They may compete for the same searches (a guess based on titles only).
+11. All India Government Jobs 2026 – Latest Central Govt Jobs | Exam Darpan  
    https://examdarpan.in/all-india-government-jobs  
    Priority 23 | score 77/100
    - MEDIUM: Only 1 links to other Exam Darpan pages.
    - MEDIUM: Only 120 words of article text.
    - LOW: Meta description is long (166 characters).
-10. Disclaimer | Exam Darpan  
-   https://examdarpan.in/disclaimer  
+12. Contact Us | Exam Darpan  
+   https://examdarpan.in/contact  
    Priority 20 | score 80/100
-   - MEDIUM: Only 2 links to other Exam Darpan pages.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
    - MEDIUM: Title is very similar to https://examdarpan.in/about. They may compete for the same searches (a guess based on titles only).
    - LOW: No publish or update date found.
-11. Privacy Policy | Exam Darpan  
-   https://examdarpan.in/privacy  
-   Priority 20 | score 80/100
-   - MEDIUM: Only 1 links to other Exam Darpan pages.
-   - MEDIUM: Title is very similar to https://examdarpan.in/editorial-policy. They may compete for the same searches (a guess based on titles only).
+13. Editorial Policy | Exam Darpan  
+   https://examdarpan.in/editorial-policy  
+   Priority 17 | score 83/100
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+   - MEDIUM: Title is very similar to https://examdarpan.in/privacy. They may compete for the same searches (a guess based on titles only).
    - LOW: No publish or update date found.
-12. All Exam Categories | Government Jobs, Results & Admit Cards | Exam Darpan  
+14. Ambedkar DBT Voucher Yojana 2026-27: आवेदन, पात्रता, ₹20,000  
+   https://examdarpan.in/rajasthan-ambedkar-dbt-voucher-yojana-2026-27  
+   Priority 17 | score 83/100
+   - MEDIUM: Mentions deadline date(s) already passed: 2026-11-30.
+   - MEDIUM: The newest year mentioned is 2026, but it is 2027.
+   - LOW: 4 image(s) without alt text.
+15. All Exam Categories | Government Jobs, Results & Admit Cards | Exam Darpan  
    https://examdarpan.in/categories  
    Priority 13 | score 87/100
    - MEDIUM: Only 266 words of article text.
    - LOW: No publish or update date found.
    - LOW: Title is long (74 characters) and may be cut off in Google.
-13. Contact Us | Exam Darpan  
-   https://examdarpan.in/contact  
-   Priority 13 | score 87/100
-   - MEDIUM: Title is very similar to https://examdarpan.in/about. They may compete for the same searches (a guess based on titles only).
-   - LOW: No publish or update date found.
-   - LOW: Title is short (24 characters).
-14. Editorial Policy | Exam Darpan  
-   https://examdarpan.in/editorial-policy  
-   Priority 10 | score 90/100
-   - MEDIUM: Title is very similar to https://examdarpan.in/privacy. They may compete for the same searches (a guess based on titles only).
-   - LOW: No publish or update date found.
-15. JEE Main 2027 Registration: आवेदन, फीस, परीक्षा तिथि और  
-   https://examdarpan.in/jee-main-2027-registration  
-   Priority 10 | score 90/100
-   - MEDIUM: Mentions deadline date(s) already passed: 2026-10-25, 2026-11-22, 2026-11-26.
-   - LOW: 4 image(s) without alt text.
 
 ## Words used here
 

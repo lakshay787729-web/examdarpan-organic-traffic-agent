@@ -2,11 +2,13 @@
 
 URL: https://examdarpan.in/about
 
-**SEO health score: 73/100** (this is this agent's own checklist score, not a Google score)
+**SEO health score: 66/100** (this is this agent's own checklist score, not a Google score)
 Words: 416 | Last read: 2026-12-31T10:43:46Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
+- **MEDIUM**: The newest year mentioned is 2026, but it is 2027.  
+  Fix: Verify whether newer notices/results exist and update the year only if the facts are confirmed.
 - **MEDIUM**: Title is very similar to https://examdarpan.in/category-scholarships. They may compete for the same searches (a guess based on titles only).  
   Fix: Decide which page should rank for this topic. Merge, differentiate, or link them clearly.
 - **MEDIUM**: Title is very similar to https://examdarpan.in/contact. They may compete for the same searches (a guess based on titles only).  

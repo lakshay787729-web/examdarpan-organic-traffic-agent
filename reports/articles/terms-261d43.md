@@ -2,11 +2,13 @@
 
 URL: https://examdarpan.in/terms
 
-**SEO health score: 97/100** (this is this agent's own checklist score, not a Google score)
+**SEO health score: 90/100** (this is this agent's own checklist score, not a Google score)
 Words: 734 | Last read: 2026-12-28T17:39:53Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
+- **MEDIUM**: The newest year mentioned is 2026, but it is 2027.  
+  Fix: Verify whether newer notices/results exist and update the year only if the facts are confirmed.
 - **LOW**: No publish or update date found.  
   Fix: Show and mark up a published/updated date so readers and Google can judge freshness.
 

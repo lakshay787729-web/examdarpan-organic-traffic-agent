@@ -2,13 +2,15 @@
 
 URL: https://examdarpan.in/disclaimer
 
-**SEO health score: 80/100** (this is this agent's own checklist score, not a Google score)
+**SEO health score: 73/100** (this is this agent's own checklist score, not a Google score)
 Words: 604 | Last read: 2026-12-25T23:35:28Z | Published: unknown | Updated: unknown
 
 ## Things to fix
 
 - **MEDIUM**: Only 2 links to other Exam Darpan pages.  
   Fix: Link to related articles where it helps readers (see suggestions below).
+- **MEDIUM**: The newest year mentioned is 2026, but it is 2027.  
+  Fix: Verify whether newer notices/results exist and update the year only if the facts are confirmed.
 - **MEDIUM**: Title is very similar to https://examdarpan.in/about. They may compete for the same searches (a guess based on titles only).  
   Fix: Decide which page should rank for this topic. Merge, differentiate, or link them clearly.
 - **LOW**: No publish or update date found.  
